@@ -1,20 +1,19 @@
 # Gerenciamento de Produtos
 
-Projeto acadêmico para praticar desenvolvimento back-end com Java e Spring Boot, com foco no gerenciamento de produtos.
+API acadêmica para praticar operações de gerenciamento de produtos com Java e Spring Boot.
 
 ## Tecnologias
 
-- Java 17
-- Spring Boot
-- Spring Data JPA
-- H2
-- Maven
+Java 17 · Spring Boot · Spring Data JPA · H2 · Maven
 
-## Como executar
+## Executar
 
-1. Clone o repositório.
-2. Abra o projeto em uma IDE compatível com Java.
-3. Aguarde o Maven baixar as dependências.
-4. Execute a classe principal da aplicação.
+No Windows, na raiz do projeto:
 
-> Projeto de estudos da graduação em Engenharia de Software.
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+Ou execute a classe principal pela IDE.
+
+Projeto de estudos de Engenharia de Software.
